@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="<%= typeof metaDescription !== 'undefined' ? metaDescription : 'BrightPath Career Institute - Building Strong Foundations for a Brighter Future' %>">
+    <meta name="keywords" content="<%= typeof metaKeywords !== 'undefined' ? metaKeywords : 'coaching institute, education, JEE, NEET, competitive exams' %>">
+    <meta name="author" content="BrightPath Career Institute">
+    
+    <!-- Open Graph Meta Tags -->
+    <% if (typeof page !== 'undefined' && page === 'home') { %>
+    <meta property="og:title" content="BrightPath Career Institute - Building Strong Foundations for a Brighter Future">
+    <meta property="og:description" content="Expert coaching for JEE, NEET, and competitive exams with experienced faculty and proven results.">
+    <meta property="og:image" content="/images/og-image.jpg">
+    <meta property="og:url" content="https://brightpathinstitute.com">
+    <meta property="og:type" content="website">
+    <% } %>
+    
+    <title><%= typeof title !== 'undefined' ? title : 'BrightPath Career Institute' %></title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="/">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>BrightPath</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="/" class="nav-link <%= (typeof page !== 'undefined' && page === 'home') ? 'active' : '' %>">Home</a>
+                <a href="/courses" class="nav-link <%= (typeof page !== 'undefined' && page === 'courses') ? 'active' : '' %>">Courses</a>
+                <a href="/about" class="nav-link <%= (typeof page !== 'undefined' && page === 'about') ? 'active' : '' %>">About</a>
+                <a href="/faculty" class="nav-link <%= (typeof page !== 'undefined' && page === 'faculty') ? 'active' : '' %>">Faculty</a>
+                <a href="/gallery" class="nav-link <%= (typeof page !== 'undefined' && page === 'gallery') ? 'active' : '' %>">Gallery</a>
+                <a href="/contact" class="nav-link <%= (typeof page !== 'undefined' && page === 'contact') ? 'active' : '' %>">Contact</a>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <%- body %>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-brand">
+                    <h3><i class="fas fa-graduation-cap"></i> BrightPath Career Institute</h3>
+                    <p>Building Strong Foundations for a Brighter Future</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/courses">Courses</a></li>
+                    <li><a href="/about">About Us</a></li>
+                    <li><a href="/faculty">Faculty</a></li>
+                    <li><a href="/gallery">Gallery</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Courses</h4>
+                <ul>
+                    <li><a href="/courses">JEE/NEET Foundation</a></li>
+                    <li><a href="/courses">11th-12th Science</a></li>
+                    <li><a href="/courses">Commerce Coaching</a></li>
+                    <li><a href="/courses">Competitive Exams</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> +91-98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> info@brightpathinstitute.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> BrightPath Career Institute, Near City Center, YourCity</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2025 BrightPath Career Institute. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="/js/main.js"></script>
+</body>
+</html>

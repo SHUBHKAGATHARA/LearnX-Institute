@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - LearnX Institute</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="/images/logo.svg" alt="LearnX Logo" class="logo-img">
+                <span class="logo-text">LearnX Institute</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="/courses" class="nav-link">Courses</a></li>
+                <li class="nav-item"><a href="/about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="/faculty" class="nav-link">Faculty</a></li>
+                <li class="nav-item"><a href="/gallery" class="nav-link active">Gallery</a></li>
+                <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-aos="fade-up">Gallery</h1>
+            <p data-aos="fade-up" data-aos-delay="200">Glimpses of our vibrant learning environment and student achievements</p>
+        </div>
+    </section>
+
+    <!-- Gallery Search and Filter -->
+    <section class="gallery-controls">
+        <div class="container">
+            <div class="search-filter-bar">
+                <div class="search-box">
+                    <input type="text" id="gallerySearch" placeholder="Search achievements...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="filter-tags">
+                    <button class="filter-tag active" data-filter="all">All</button>
+                    <button class="filter-tag" data-filter="iit">IIT Selections</button>
+                    <button class="filter-tag" data-filter="neet">Medical</button>
+                    <button class="filter-tag" data-filter="boards">Board Toppers</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our Success Stories</h2>
+                <p>Celebrating the achievements of our brilliant graduates</p>
+            </div>
+            <div class="gallery-grid">
+                <!-- Graduate Success Stories -->
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop&crop=face" alt="Graduate Student">
+                    <div class="gallery-overlay">
+                        <h3>Arjun Patel</h3>
+                        <p>JEE Advanced AIR 45 - IIT Bombay CSE</p>
+                        <div class="achievement-badge">
+                            <i class="fas fa-trophy"></i>
+                            <span>Top Ranker</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616c80fcfcb?w=500&h=500&fit=crop&crop=face" alt="Graduate Student">
+                    <div class="gallery-overlay">
+                        <h3>Priya Sharma</h3>
+                        <p>NEET AIR 123 - AIIMS Delhi MBBS</p>
+                        <div class="achievement-badge">
+                            <i class="fas fa-medal"></i>
+                            <span>AIIMS Qualified</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=500&h=500&fit=crop&crop=face" alt="Graduate Student">
+                    <div class="gallery-overlay">
+                        <h3>Rahul Kumar</h3>
+                        <p>JEE Mains 99.8%ile - NIT Trichy ECE</p>
+                        <div class="achievement-badge">
+                            <i class="fas fa-star"></i>
+                            <span>99+ Percentile</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=500&h=500&fit=crop&crop=face" alt="Graduate Student">
+                    <div class="gallery-overlay">
+                        <h3>Sneha Reddy</h3>
+                        <p>CBSE Board 98.4% - Merit Scholarship</p>
+                        <div class="achievement-badge">
+                            <i class="fas fa-award"></i>
+                            <span>Board Topper</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500&h=500&fit=crop&crop=face" alt="Graduate Student">
+                    <div class="gallery-overlay">
+                        <h3>Vikram Singh</h3>
+                        <p>NEET AIR 89 - JIPMER Puducherry</p>
+                        <div class="achievement-badge">
+                            <i class="fas fa-heartbeat"></i>
+                            <span>Medical Topper</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="600">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=500&h=500&fit=crop&crop=face" alt="Graduate Student">
+                    <div class="gallery-overlay">
+                        <h3>Ananya Gupta</h3>
+                        <p>JEE Advanced AIR 156 - IIT Delhi EE</p>
+                        <div class="achievement-badge">
+                            <i class="fas fa-bolt"></i>
+                            <span>IIT Qualified</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="/images/course-jee.svg" alt="Modern Classroom">
+                    <div class="gallery-overlay">
+                        <h3>Modern Classrooms</h3>
+                        <p>State-of-the-art learning facilities</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="/images/course-neet.svg" alt="Students">
+                    <div class="gallery-overlay">
+                        <h3>Student Activities</h3>
+                        <p>Interactive learning sessions</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="/images/course-boards.svg" alt="Achievement">
+                    <div class="gallery-overlay">
+                        <h3>Success Stories</h3>
+                        <p>Celebrating student achievements</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="/images/logo-white.svg" alt="BrightPath Logo" class="footer-logo-img">
+                        <span class="footer-logo-text">BrightPath Career Institute</span>
+                    </div>
+                    <p class="footer-description">Empowering students to achieve their academic and career goals through quality education and personalized guidance.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2024 BrightPath Career Institute. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="/js/main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Gallery search and filter functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchInput = document.getElementById('gallerySearch');
+            const filterTags = document.querySelectorAll('.filter-tag');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            // Search functionality
+            if (searchInput) {
+                searchInput.addEventListener('input', function() {
+                    const searchTerm = this.value.toLowerCase();
+                    
+                    galleryItems.forEach(item => {
+                        const text = item.textContent.toLowerCase();
+                        if (text.includes(searchTerm)) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            }
+
+            // Filter functionality
+            filterTags.forEach(tag => {
+                tag.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+
+                    // Update active tag
+                    filterTags.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+
+                    // Filter items
+                    galleryItems.forEach(item => {
+                        if (filter === 'all') {
+                            item.style.display = 'block';
+                        } else {
+                            const itemText = item.textContent.toLowerCase();
+                            if (itemText.includes(filter)) {
+                                item.style.display = 'block';
+                            } else {
+                                item.style.display = 'none';
+                            }
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

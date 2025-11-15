@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - LearnX Institute</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="/images/logo.svg" alt="LearnX Logo" class="logo-img">
+                <span class="logo-text">LearnX Institute</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="/courses" class="nav-link">Courses</a></li>
+                <li class="nav-item"><a href="/about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="/faculty" class="nav-link">Faculty</a></li>
+                <li class="nav-item"><a href="/gallery" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="/contact" class="nav-link active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-aos="fade-up" style="color: var(--dark-color); font-weight: 800;">Get In Touch</h1>
+            <p data-aos="fade-up" data-aos-delay="200" style="color: var(--gray-color); font-weight: 500;">Connect with LearnX Institute for admissions and course information</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="contact-form" data-aos="fade-right">
+                        <h2>Send us a Message</h2>
+                        <form>
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <select required>
+                                    <option value="">Select Course Interest</option>
+                                    <option value="jee">JEE Main & Advanced</option>
+                                    <option value="neet">NEET Preparation</option>
+                                    <option value="boards">Board Exams</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="contact-info" data-aos="fade-left">
+                        <h2>Get in Touch</h2>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Address</h4>
+                                    <p>Dhrol, Jamnagar, Gujarat, India</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+91 8799380134</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>info@learnxinstitute.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h4>Hours</h4>
+                                    <p>Monday - Saturday: 8:00 AM - 8:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Support Section -->
+    <section class="live-support">
+        <div class="container">
+            <div class="support-banner" data-aos="fade-up">
+                <div class="support-content">
+                    <div class="support-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <div class="support-text">
+                        <h3>Need Immediate Help?</h3>
+                        <p>Our counselors are available to assist you with admissions and course selection</p>
+                    </div>
+                    <div class="support-actions">
+                        <button class="live-chat-btn" onclick="startLiveChat()">
+                            <i class="fas fa-comments"></i>
+                            <span>Start Live Chat</span>
+                            <div class="online-indicator"></div>
+                        </button>
+                        <a href="tel:+918799380134" class="call-now-btn">
+                            <i class="fas fa-phone"></i>
+                            Call Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="/images/logo-white.svg" alt="LearnX Logo" class="footer-logo-img">
+                        <span class="footer-logo-text">LearnX Institute</span>
+                    </div>
+                    <p class="footer-description">Empowering students to achieve their academic and career goals through quality education and personalized guidance.</p>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/courses">Courses</a></li>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/faculty">Faculty</a></li>
+                        <li><a href="/gallery">Gallery</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2024 LearnX Institute. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="/js/main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Live Chat functionality
+        function startLiveChat() {
+            // In a real implementation, this would connect to a live chat service
+            const chatWindow = window.open('', 'LiveChat', 'width=400,height=600');
+            chatWindow.document.write(`
+                <html>
+                <head><title>Live Chat - LearnX Institute</title></head>
+                <body style="font-family: Inter, sans-serif; padding: 20px; background: linear-gradient(135deg, #0891B2, #8B5CF6); color: white;">
+                    <h2>Live Chat Support</h2>
+                    <p>Thank you for contacting LearnX Institute!</p>
+                    <p>For immediate assistance, please:</p>
+                    <ul>
+                        <li>Call us: +91 8799380134</li>
+                        <li>WhatsApp: +91 8799380134</li>
+                        <li>Visit us: Dhrol, Jamnagar</li>
+                    </ul>
+                    <p>Our counselors will be with you shortly!</p>
+                    <button onclick="window.close()" style="background: white; color: #0891B2; border: none; padding: 10px 20px; border-radius: 20px; cursor: pointer;">Close</button>
+                </body>
+                </html>
+            `);
+        }
+    </script>
+</body>
+</html>
